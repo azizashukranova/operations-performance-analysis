@@ -1,0 +1,7 @@
+date,department,tasks_completed,hours_worked,region
+2024-01-01,Logistics,120,40,North
+2024-01-02,Logistics,110,42,North
+2024-01-01,Customer Support,200,50,South
+2024-01-02,Customer Support,190,48,South
+2024-01-01,Manufacturing,80,60,West
+2024-01-02,Manufacturing,85,62,West
